@@ -1,5 +1,5 @@
 {
-    "name": "@zilliz/claude-context-mcp",
+    "name": "@iflow-mcp/claude-context",
     "version": "0.1.3",
     "description": "Model Context Protocol integration for Claude Context",
     "type": "module",
